@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "gallery-project",
   "private": true,
   "version": "0.0.0",
@@ -24,5 +25,11 @@
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.6.0",
     "vite": "^8.0.12"
+=======
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "from": "^0.1.7",
+    "tailwindcss": "^4.3.3"
+>>>>>>> d46c4916381bf2e3e696f0380f132dc41fc06446
   }
 }
